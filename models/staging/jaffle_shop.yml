@@ -1,0 +1,33 @@
+version: 2
+sources:
+  - name: RAW
+    database: DEV_JAFFLE_SHOP
+    schema: RAW
+    tags: ["raw_customer"]
+    quoting:
+      identifier: true
+    tables:
+      - name: CUSTOMER
+        description: raw layer source customer table
+        meta:
+          unique_key: ["c_customer_id"]
+      
+      - name: ORDERS
+        description: raw layer source orders table
+        meta:
+          unique_key: ["O_ORDERKEY"]
+      
+      - name: INVENTORY
+        description: raw layer source inventory table
+        meta:
+          unique_key: ["rownum"]
+      
+      - name: ITEM
+        description: raw layer source item table
+        meta:
+          unique_key: ["I_ITEM_SK"]
+      
+      - name: STORE
+        description: raw layer source store table
+        meta:
+          unique_key: ["S_STORE_SK"]

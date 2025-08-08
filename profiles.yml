@@ -1,0 +1,14 @@
+jaffle_shop:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      authenticator: username_password_mfa
+      account: LBKWBCW-ID56729
+      warehouse: COMPUTE_WH
+      role: ACCOUNTADMIN
+      password: Poiuytrewq@4321
+      database: DEV_JAFFLE_SHOP
+      user: KCHITRANJAN
+      threads: 16
+      schema: PUBLIC
